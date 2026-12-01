@@ -6,20 +6,40 @@ class Program
     {
         Console.WriteLine("Hello World! Ben");
         
-        int x;
-        x = 5;
-        Console.WriteLine(x);
 
-    string mainname = "Bernard Martey Mensah";
-    Console.WriteLine(mainname);
+    int guess = 0;
+    Random number;
+    number = new Random();
 
-string name = "Wilfred Awuku";
-Console.WriteLine("What is your name?");
-string mname = Console.ReadLine();
-Console.WriteLine($"your name is {mname}");
-
-
+    int secretNumber = number.Next(1, 101);
+    int guessCount = 0;
     
 
+
+    while (guess != secretNumber)
+    {
+        Console.Write("\nWhat is your guess? ");
+         guess = int.Parse(Console.ReadLine());
+
+         guessCount++;
+        
+            if (guess < secretNumber)
+                {
+                    Console.WriteLine("Higher");
+                }
+            
+            else if (guess > secretNumber)
+                {
+                    Console.WriteLine("Lower");
+                }
+
+            else
+                {
+                    Console.WriteLine("You guessed it right!");
+                }
+
     }
+          
+    }
+    
 }
