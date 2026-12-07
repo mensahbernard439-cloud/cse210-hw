@@ -87,6 +87,7 @@ public class ReflectionActivity : Activity
             ShowSpinner(Math.Min(5, remaining));
         }
 
+        RecordSession();
         DisplayEndingMessage();
     }
 }

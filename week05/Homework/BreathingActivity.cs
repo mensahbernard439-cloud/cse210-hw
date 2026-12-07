@@ -37,6 +37,7 @@ public class BreathingActivity : Activity
             Console.WriteLine();
         }
 
+        RecordSession();
         DisplayEndingMessage();
     }
 }

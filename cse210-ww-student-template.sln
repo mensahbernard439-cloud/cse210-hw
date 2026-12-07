@@ -31,7 +31,7 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Sandbox", "sandbox\Sandbox\
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "week05", "week05", "{1625D5AC-DA72-440B-BEAD-10EA1BC43FF6}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Homework", "week05\Homework\Homework.csproj", "{43747AB7-08F4-40D8-9C09-0375269692A9}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Mindfulness", "week05\Homework\Mindfulness.csproj", "{43747AB7-08F4-40D8-9C09-0375269692A9}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "week02", "week02", "{B5BEAF5E-7F55-4411-AC6D-7E6DEDAFACB1}"
 EndProject

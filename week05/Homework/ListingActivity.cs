@@ -62,6 +62,7 @@ public class ListingActivity : Activity
         Console.WriteLine();
         Console.WriteLine($"You listed {_responses.Count} items!");
 
+        RecordSession();
         DisplayEndingMessage();
     }
 }
